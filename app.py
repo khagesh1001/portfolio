@@ -34,7 +34,7 @@ PROJECTS = [
     },
     {
         "number": "02",
-        "name": "CarsioSense.ML",
+        "name": "CardioSense.ML",
         "category": "MACHINE LEARNING",
         "description": "A Machine Learning-based Heart Disease Risk Prediction Model that analyzes patient health parameters and medical attributes to predict the likelihood of heart disease. The model uses trained ML algorithms to identify potential risk factors and provide data-driven predictions, helping users gain insights into their cardiovascular health.",
         "tech": ["Python", "Pandas", "MatplotLib", "NumPy", "Seaborn", "XGBoost", "Sci-kit Learn"],
@@ -199,7 +199,7 @@ a:hover {{
 .hero-title {{
     font-size: clamp(45px, 8vw, 86px);
     line-height: 1.05;
-    letter-spacing: -5px;
+    letter-spacing: -2px;
     font-weight: 800;
     margin: 0;
 }}
@@ -815,7 +815,7 @@ st.markdown("""
 skills = [
     ("01", "PROGRAMMING", "Python · SQL · Git · APIs"),
     ("02", "DATA ANALYTICS", "Pandas · NumPy · Excel · Power BI"),
-    ("03", "MACHINE LEARNING", "Scikit-learn · Model Evaluation · Feature Engineering"),
+    ("03", "MACHINE LEARNING", "Scikit-learn · Model Evaluation · Feature Engg"),
     ("04", "VISUALIZATION", "Plotly · Matplotlib · Seaborn"),
     ("05", "DEPLOYMENT", "Azure · AWS · Streamlit · GitHub · Cloud"),
     ("06", "CURRENT OBSESSION", "AI · Automation · Learning new things")
